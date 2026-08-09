@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Remix: Xamos Tinoman",
+  "description": "Plateforme Fintech africaine moderne avec suivi cartographique Google Maps, investissements à haut rendement, transferts d\u0027argent via Flutterwave et bonus de réunion quotidiens.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

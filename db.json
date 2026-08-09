@@ -1,0 +1,38 @@
+{
+  "users": {
+    "694841595": {
+      "phoneNumber": "694841595",
+      "name": "Super Administrateur Xamos",
+      "walletCFA": 2500000,
+      "referralCode": "XAMOS-ADMIN",
+      "referredBy": "",
+      "currencyZone": "XAF",
+      "selectedCountry": "Cameroun",
+      "isVip": true,
+      "createdAt": "2026-07-13T10:10:41.081Z"
+    }
+  },
+  "investments": [],
+  "transactions": [
+    {
+      "id": "tx_init",
+      "userId": "694841595",
+      "type": "deposit",
+      "amount": 2500000,
+      "fee": 0,
+      "status": "success",
+      "description": "Solde initial administrateur",
+      "timestamp": "2026-07-13T10:10:41.082Z"
+    }
+  ],
+  "config": {
+    "currentMeetingCode": "XAMOS-20H-BONUS",
+    "meetingBonusMin": 2,
+    "meetingBonusMax": 500,
+    "feesCollected": 0,
+    "adminNumber": "694841595",
+    "claimedMeetings": {},
+    "licensePool": 5000000000,
+    "withdrawalsBlocked": false
+  }
+}
